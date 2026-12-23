@@ -1,0 +1,23 @@
+{
+  "name": "terminal3-triage-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Issue Triage Agent on Terminal 3 ADK: triages GitHub issues inside a TEE, traction counted per DID",
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "connect": "tsx src/agent.ts connect",
+    "register": "tsx src/agent.ts register",
+    "test": "tsx src/triage.test.ts",
+    "setup": "tsx src/agent.ts setup",
+    "setup:otp": "tsx src/agent-otp.ts setup",
+    "connect:otp": "tsx src/agent-otp.ts connect"
+  },
+  "dependencies": {
+    "@terminal3/t3n-sdk": "latest"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
