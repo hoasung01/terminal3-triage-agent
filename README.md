@@ -32,6 +32,15 @@ See [SPEC.md](SPEC.md) for the locked scope and acceptance tests.
    manual (1–2 business days).
 
 ## Status
-Scaffold 2026-12-20. Triage API + dashboard verified locally. T3 connection
-and agent registration pending the API key. Submission deadline
+Scaffold 2026-12-20. Triage API + dashboard verified locally.
+Repo: https://github.com/hoasung01/terminal3-triage-agent
+Terminal 3 registration completed 2026-12-23 via Email OTP
+(`npm run setup:otp`):
+- User DID: `did:t3n:018d16904a49a515904a03820a09c89c9e5c7939`
+- Organisation DID: `did:t3n:ebf8d5aef56b3d264ec9418ea36608610d14498b`
+- Agent DID: `did:t3n:28405d55b4576d0986198eed501ca384fd45dacf`
+  (agent apiKey stored locally in `.env`, never committed)
+- Manual agent verification pending (1–2 business days).
+Traction so far: 0 credits consumed, 0 unique DIDs (honest zero;
+dashboard counts are self-reported via `x-did`). Submission deadline
 2026-12-24 22:59 VN (DoraHacks).
